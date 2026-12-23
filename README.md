@@ -6,6 +6,13 @@
 
 Greg, Rudolph's Understudy — a one-line entry naming Santa's backup reindeer for the make.fun contest "Santa's Backup Reindeer: The One-Line Naming Contest". The program writes the single 129-character entry line to `/output/entry.txt`, inside the contest's 160-character gate.
 
+## Why Greg
+
+The joke is the contrast: every famous reindeer gets a song and a glowing
+nose, while the backup is just Greg — nose unlit, but prepared, with a
+charged headlamp and his union card in hoof. He is ready for the one night
+Rudolph calls in sick, and still nobody has written him a song.
+
 ## Run it
 
 ```sh
