@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/lrsx163/backup-reindeer-dec23/rank.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
 [![reward](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/lrsx163/backup-reindeer-dec23/reward.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
 
-Greg, Rudolph's Understudy — a one-line entry naming Santa's backup reindeer for the make.fun contest "Santa's Backup Reindeer: The One-Line Naming Contest". The program writes the single entry line to `/output/entry.txt`.
+Greg, Rudolph's Understudy — a one-line entry naming Santa's backup reindeer for the make.fun contest "Santa's Backup Reindeer: The One-Line Naming Contest". The program writes the single 129-character entry line to `/output/entry.txt`, inside the contest's 160-character gate.
 
 ## Run it
 
